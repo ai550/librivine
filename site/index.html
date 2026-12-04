@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>LibriVine | A home for the books you own</title>
+<meta name="description" content="LibriVine is a self-hosted library for browsing your ebooks, reading in your browser and keeping notes with the passages that inspired them.">
+<style>
+:root{color-scheme:light;--paper:#f7f5ed;--ink:#162b21;--muted:#465b4e;--line:#cbd2c4;--pine:#183b2e;--mint:#d7e7c9;--white:#fffdf6}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,sans-serif}a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid #b97636;outline-offset:5px}h1,h2,h3,p{margin:0}h1,h2,.quote{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em;line-height:1.04}.shell{width:min(1160px,calc(100% - 64px));margin:auto}.skip{position:absolute;left:14px;top:-100px;background:var(--white);padding:8px}.skip:focus{top:8px;z-index:2}
+header .shell,footer .shell{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:21px 0}header{border-bottom:1px solid var(--line)}.brand{display:inline-flex;align-items:center;gap:9px;font-family:Georgia,serif;font-weight:bold;font-size:24px;text-decoration:none}.brand svg{width:31px;height:31px}nav{display:flex;flex-wrap:wrap;gap:20px;font-size:14px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1fr 1.13fr;gap:46px;align-items:center;padding:84px 0 75px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}h1{font-size:clamp(56px,7.1vw,99px);margin:15px 0 21px;max-width:10ch}.lede{max-width:36ch;font-size:19px;color:var(--muted)}.buttons{display:flex;flex-wrap:wrap;gap:11px;margin-top:29px}.button{font-weight:650;text-decoration:none;padding:11px 17px;border:1px solid var(--pine);border-radius:7px;display:inline-block}.primary{color:var(--white);background:var(--pine)}.button:hover{box-shadow:0 3px 0 #91a58a}.hint{font-size:13px;color:var(--muted);margin-top:13px}
+figure{position:relative;margin:0;background:#203b31;border-radius:18px;padding:27px 24px 15px;color:#fffef5;box-shadow:0 20px 45px #192f2220;background-image:radial-gradient(ellipse at 72% 4%,#819676,transparent 65%),radial-gradient(ellipse at 3% 83%,#53775c,transparent 54%)}.mock{min-width:0;border:1px solid #adc1a677;border-radius:11px;background:#eae9daec;color:#22382b;overflow:hidden;box-shadow:inset 0 1px #ffffff81,0 14px 28px #101e1777;backdrop-filter:blur(12px)}.mock-head{padding:9px 13px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid #bdc5b3;display:flex;justify-content:space-between;gap:8px}.reader{display:grid;grid-template-columns:1.45fr 1fr;min-height:242px}.page,.notes{padding:24px 16px}.page{background:var(--white)}.notes{border-left:1px solid #bdc5b3}.mock-label{font-size:10px;letter-spacing:.12em;font-weight:750;text-transform:uppercase}.quote{font-size:clamp(22px,3.2vw,41px);margin:16px 0 12px}.quote mark{background:#dce8ba;color:inherit;padding:0 .05em}.mini{font-size:12px;line-height:1.55}.note-card{border-radius:6px;background:#f9f7ed;border:1px solid #bac5b1;padding:12px;margin:15px 0 0}.note-card strong{display:block;margin-bottom:5px}figcaption{font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-top:12px;color:#e1ebd5}
+.band{border-top:1px solid var(--line);padding:50px 0 60px}.section-head{margin-bottom:26px}.section-head h2{font-size:clamp(36px,5vw,56px);margin-top:8px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.card{background:#eeefe4;border:1px solid var(--line);border-radius:9px;padding:20px}.card span{font-size:12px;color:var(--muted);font-weight:bold}.card h3{font:26px/1.1 Georgia,serif;margin:8px 0}.card p{color:var(--muted)}.steps{list-style:none;margin:0;padding:0}.steps li{display:grid;grid-template-columns:41px 1fr;gap:12px;padding:15px 0;border-top:1px solid var(--line)}.steps b{color:var(--muted);font-size:13px}.steps h3{font-size:17px}.steps p{color:var(--muted)}.release{background:var(--mint);padding:18px;border-radius:8px;margin-top:18px}footer{background:var(--pine);color:var(--white)}footer small{font-size:13px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:35px;padding:50px 0}.shell{width:calc(100% - 40px)}.cards{grid-template-columns:1fr}.reader{min-height:0}}
+@media(max-width:400px){header .shell{flex-wrap:wrap;gap:6px;padding:12px 0}figure{padding:15px 12px 11px}.page,.notes{padding:16px 10px}.note-card{padding:7px}.quote{font-size:23px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="shell"><a class="brand" href="#" aria-label="LibriVine home"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><path d="M16 26c-4-4-8-5-13-5V7c5 0 9 1 13 5 4-4 8-5 13-5v14c-5 0-9 1-13 5Zm0-14v14"/><path d="M20 16c1.4-2.2 3.3-3.3 5.5-3.6"/></svg>LibriVine</a><nav aria-label="Main"><a href="#features">Features</a><a href="#setup">Setup</a><a href="https://github.com/ai550/librivine">GitHub</a></nav></div></header>
+<main id="main">
+<div class="shell hero">
+<div><p class="eyebrow">A self-hosted ebook library</p><h1>A home for the books you own.</h1><p class="lede">Browse your collection, read in your browser and keep Markdown notes beside the passages that sparked them.</p>
+<div class="buttons"><a class="button primary" href="#setup">See how it works</a><a class="button" href="https://github.com/ai550/librivine">View on GitHub</a></div><p class="hint">Early preview. The GitHub repo is private for now.</p></div>
+<figure><div class="mock"><div class="mock-head"><span>LibriVine / Reader</span><span>Sample book</span></div><div class="reader"><div class="page"><div class="mock-label">Chapter 01</div><p class="quote">Some sentences are <mark>worth keeping.</mark></p><p class="mini">Select a passage as you read. Your note stays linked to the words that inspired it.</p></div><div class="notes"><div class="mock-label">Margin notes</div><div class="note-card mini"><strong>My reading note</strong>Come back to this idea when I next sort through my highlights.</div></div></div></div><figcaption>Reader concept · illustrative preview</figcaption></figure>
+</div>
+<section class="band" id="features"><div class="shell"><div class="section-head"><p class="eyebrow">The reading experience</p><h2>From scattered files to a reading room.</h2></div><div class="cards">
+<article class="card"><span>01 / LIBRARY</span><h3>Find your next read</h3><p>Give your ebook collection one place to browse instead of digging through folders.</p></article>
+<article class="card"><span>02 / READER</span><h3>Stay with the page</h3><p>Open a book in your browser and read in a view built around the text.</p></article>
+<article class="card"><span>03 / NOTES</span><h3>Keep the context</h3><p>Attach a Markdown note to the passage you selected so you can find both again.</p></article>
+</div></div></section>
+<section class="band" id="setup"><div class="shell"><div class="section-head"><p class="eyebrow">Getting started</p><h2>Run it on your own machine.</h2></div>
+<ol class="steps">
+<li><b>01</b><div><h3>Install LibriVine</h3><p>Start with the GitHub README once the first release is available. It will list the requirements and exact install commands.</p></div></li>
+<li><b>02</b><div><h3>Start it locally and add books</h3><p>Run LibriVine on the machine that holds your collection, open its local URL and add a sample book first.</p></div></li>
+<li><b>03</b><div><h3>Read and make a note</h3><p>Open a book, select a passage and write a Markdown note. Reopen the passage to see the note in context.</p></div></li>
+</ol>
+<div class="release"><strong>Release status:</strong> Not public yet. The install guide and any supported deployment options will live in the <a href="https://github.com/ai550/librivine">GitHub repo</a>.</div>
+</div></section>
+</main>
+<footer><div class="shell"><span class="brand">LibriVine</span><small>A personal library you host yourself.</small></div></footer>
+</body></html>
